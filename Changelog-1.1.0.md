@@ -1,0 +1,3 @@
+- Need now the [Recipes Library](https://www.curseforge.com/minecraft/mc-mods/recipes-library) mod
+- Lock Dynamical Compass Recipe now only works with not locked Dynamical Compasses
+- Mod now works for Forge 1.16.1-32.0.67 and later
