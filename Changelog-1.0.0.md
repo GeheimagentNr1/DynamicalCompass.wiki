@@ -1,0 +1,7 @@
+- Dynamical Compass Item added
+- Dynamical Compass directs to the direction of the set destination position
+- The destination of a Dynamical Compass can now be set by sneak/shift right-clicking on a clock.
+- Dynamical Compass rotates randomly, if the player is not in the destination dimension or the destination isn't set.
+- Dynamical Compass can now be locked by crafting the Compass with a glass pane.
+- Dynamical Compass can be melted to a Gold Ingot
+- Command added with which the executer can give multiple or one player a Dynamical Compass, choosing where the destination is and if the compass is locked or not.
