@@ -1,0 +1,2 @@
+- Added Recipe to Rename Dynamical Compass with a Name Tag, because it was not possible with the Anvil.
+- Needs now [Recipes Library](https://www.curseforge.com/minecraft/mc-mods/recipes-library) Version 1.1.0 or later.
