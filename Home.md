@@ -1,7 +1,7 @@
 Welcome to the Dynamical Compass wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dynamical-compass).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dynamical-compass) and [Modrinth](https://modrinth.com/mod/dynamical-compass).  
 
 ## Versions
 * [[1.X.X]]
