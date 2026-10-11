@@ -1,0 +1,11 @@
+- Add compatibility for minecraft version 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.21.10
+- Add compatibility for minecraft version 1.21.2, 1.21.3
+- Add compatibility for minecraft version 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.21.10
+- Add compatibility for minecraft version 1.21.11
+- Add compatibility for minecraft version 26.1, 26.1.1, 26.1.2, 26.2
+- Add compatibility for minecraft version 26.3
+- Requires RecipesLibrary 4.0.1 or newer. (all Minecraft versions except 1.21.1)
+- The needle is rendered by the vanilla compass item model. The compass stores its target additionally as vanilla `minecraft:lodestone_tracker` (not tracked, no lodestone needed). (Minecraft 1.21.4 and newer only)
+- The compass additionally stores its target as vanilla `minecraft:lodestone_tracker` (not tracked, no lodestone needed), so it keeps pointing after a world is updated to Minecraft 1.21.4 or newer. (Minecraft 1.21.2 - 1.21.3 only)
+- Compasses from worlds of older Minecraft versions get their target back when the player logs in with them in the inventory. (Minecraft 1.21.4 and newer only)
+- `/giveDC` plays the pickup sound only for the receiving player. (Minecraft 1.21.2 - 1.21.10 only)
